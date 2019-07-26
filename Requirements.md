@@ -17,3 +17,4 @@ MVP (No login will be required):
    2. User will see the first 100 rows in the table and table stats
    3. Data will be loaded asynchronous on chunks
 
+
