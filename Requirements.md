@@ -18,3 +18,9 @@ MVP (No login will be required):
    3. Data will be loaded asynchronous on chunks
 
 
+To be defined:
+ - Storage: SQL, NoSQL
+ - Backend Components
+ - Protocol
+ - Interaction
+ - Performance Considerations
