@@ -24,3 +24,20 @@ To be defined:
  - Protocol
  - Interaction
  - Performance Considerations
+
+- Data Operations
+ - upload
+ - clone
+ - filter (with drop)
+
+- Metadata column table
+ - table
+ - column
+ - no_of_nulls
+ - no_of_strings
+ - no_of_integers
+
+- Metadata table
+ - table
+ - rows
+ - date
