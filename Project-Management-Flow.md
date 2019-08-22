@@ -11,4 +11,3 @@ Project Creation:
  - an UUID is assigned to the project and a new row is stored in the Projects Database & Table
  - a new Database file is created with the {uuid}.db 
  - for the new database the necessary tables are created: sources, columns, meta
-
